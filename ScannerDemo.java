@@ -5,16 +5,20 @@
  */
 public class ScannerDemo {
 
-	// This needs to be changed !
-	private static String file1 = "C:\\Users\\cscharff\\eclipse-workspace\\ScannerSolution\\src\\prog1.jay";
+	// File to scan. The path is relative to the folder the program is run from.
+	private static String file1 = "prog1.jay";
 	private static int counter = 1;
 
 	public static void main(String args[]) {
 		TokenStream ts = new TokenStream(file1);
 		System.out.println(file1);
 		while (!ts.isEndofFile()) {
-			// TO BE COMPLETED
-			// System.out.println("Token " + counter++ + " - Type: " + tk.getType() + " - Value: " + tk.getValue());
+			Token tk = ts.nextToken();
+			// When the end of the file is reached the scanner returns an
+			// empty token. It is not a real token so it is not printed.
+			if (!tk.getValue().isEmpty()) {
+				System.out.println("Token " + counter++ + " - Type: " + tk.getType() + " - Value: " + tk.getValue());
+			}
 		}
 	}
 }
