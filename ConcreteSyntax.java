@@ -5,10 +5,6 @@
 //  Each method corresponds to a concrete syntax grammar rule, 
 // which appears as a comment at the beginning of the method.
 
-// This code DOES NOT implement a parser for KAY. You have to complete
-// the code and also make sure it implements a parser for KAY - not something
-// else.
-
 public class ConcreteSyntax {
 
 	// READ THE COMPLETE FILE FIRST

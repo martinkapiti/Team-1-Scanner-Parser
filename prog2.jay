@@ -22,7 +22,7 @@ main {
 
 	// if without an else
 	if (i <> n) i := n;
-	
+
 	// != is accepted as well as <>
 	if (i != n) i := n;
 
@@ -49,6 +49,4 @@ main {
 
 	// This is a semantical error. It is not detected during the parsing.
 	x := True;
-
-	
 }
