@@ -2,10 +2,6 @@
 
 // Implementation of the Scanner for JAY
 
-// This code DOES NOT implement a scanner for JAY yet. You have to complete
-// the code and also make sure it implements a scanner for JAY - not something
-// else.
-
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
@@ -20,11 +16,6 @@ public class TokenStream {
 	private boolean isEof = false; // is end of file
 	private char nextChar = ' '; // next character in input stream
 	private BufferedReader input;
-
-	// This function was added to make the demo file work
-	public boolean isEoFile() {
-		return isEof;
-	}
 
 	// Constructor
 	// Pass a filename for the program text as a source for the TokenStream.
@@ -231,8 +222,8 @@ public class TokenStream {
 		return (c == '\r' || c == '\n' || c == '\f');
 	}
 
-	private boolean isEndOfToken(char c) { // Is the value a seperate token?
-		return (isWhiteSpace(nextChar) || isOperator(nextChar) || isSeparator(nextChar) || isEof);
+	private boolean isEndOfToken(char c) { // Is c end of current token?
+		return (isWhiteSpace(c) || isOperator(c) || isSeparator(c) || isEof);
 	}
 
 	private void skipWhiteSpace() {
@@ -261,6 +252,7 @@ public class TokenStream {
 		return (c >= '0' && c <= '9');
 	}
 
+	// This function was added to make the demo file work
 	public boolean isEndofFile() {
 		return isEof;
 	}
