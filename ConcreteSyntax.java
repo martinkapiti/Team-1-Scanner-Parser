@@ -41,10 +41,10 @@ public class ConcreteSyntax {
 
 	public Program program() {
 		// Program --> main '{' Declarations Statements '}'
-		String[] header = { "main", "{" };
+		String[] header = { "void", "main", "(", ")", "{" };
 		Program p = new Program();
 		for (int i = 0; i < header.length; i++)
-			// bypass " main { "
+			// bypass " void main () { "
 			match(header[i]);
 		p.decpart = declarations();
 		p.body = statements();

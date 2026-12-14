@@ -1,7 +1,7 @@
 // Test for the KAY parser
 // The programs of the class testing document, written in KAY, in one program
 
-main {
+void main () {
 	integer i, n, x, y, max;
 	int j;
 	bool b1, b2, b3;

@@ -211,7 +211,7 @@ public class TokenStream {
 	private boolean isKeyword(String s) {
 		// The keywords of KAY. Both int and integer are accepted for the type.
 		return (s.equals("bool") || s.equals("else") || s.equals("if") || s.equals("int") || s.equals("integer")
-				|| s.equals("main") || s.equals("while"));
+				|| s.equals("void") || s.equals("main") || s.equals("while"));
 	}
 
 	private boolean isWhiteSpace(char c) {

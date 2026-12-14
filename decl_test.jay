@@ -1,5 +1,0 @@
-main {
-    integer a;
-    a := 5;
-    integer b;
-}

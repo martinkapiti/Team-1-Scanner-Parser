@@ -1,4 +1,4 @@
-main {
+void main () {
     integer a;
     if a < 5) a := 1;
 }
